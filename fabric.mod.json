@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "baconmod",
+  "version": "${version}",
+  "name": "BaconMod",
+  "description": "Schreibe 'Bacon' im Chat und erhalte eine Orbital-Strike-Angel!",
+  "authors": [
+    "Du"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.baconmod.BaconMod"
+    ]
+  },
+  "mixins": [
+    "baconmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
